@@ -1,0 +1,19 @@
+[project]
+name = "plaza-cartel"
+version = "0.0.1"
+description = "Plaza-Cartel is a vibrant video sharing hub where users upload clips, craft custom playlists, and generate shareable links to immersive webpages that loop their selections endlessly. Perfect for mood boards, events, or endless vibes—seamlessly blending creativity with effortless playback. JavaScript-powered for smooth, responsive experiences."
+authors = [
+    {name = "gcca", email = "plaza@gcca.dev"},
+]
+dependencies = []
+requires-python = ">=3.13"
+readme = "README.md"
+license = {text = "AGPL-3.0-or-later"}
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+
+[tool.pdm]
+distribution = true
